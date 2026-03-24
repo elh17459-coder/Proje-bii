@@ -1,0 +1,25 @@
+*{
+
+}
+  /* debut de l'entete */
+   #entete{
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    background-color: pink;
+    justify-content: space-around;
+    align-items: center;
+    box-shadow: 2px 2px 6px black;
+    z-index: 1000;
+   }
+    /* fin de l'entete */
+ /* debut de section hero */
+ #hero{
+  background-color: white;  
+  padding: 1rem 10%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10rem;
+ }
+      /* fin de section hero  */
